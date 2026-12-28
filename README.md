@@ -1,16 +1,22 @@
-## Hi there 👋
+# Nathan Leeks
 
-<!--
-**Yibbzz/Yibbzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS developer in the UK. I build cloud data pipelines and geospatial tools in Python, and I'm interested in how accurate spatial analysis really is.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[viewshed](https://github.com/Yibbzz/viewshed)**: fast, exact line-of-sight analysis for Python and Rust, including wind farm visibility. `pip install viewshed`
+- **[NetworkForge](https://github.com/Yibbzz/networkforge)** and its **[QGIS plugin](https://github.com/Yibbzz/networkforge-qgis)**: add proposed roads, cycleways and paths to OpenStreetMap, and compare routes before and after. `pip install networkforge`
+- **[GeoServer ConfigOps](https://github.com/Yibbzz/geoserver-configops)**: GeoServer configuration as code, with plan, apply and drift detection. `pip install geoserver-configops`
+- **[GeoServer DataOps](https://github.com/Yibbzz/geoserver-dataops)**: open GIS data loaded into PostGIS and kept up to date from YAML files. `pip install geoserver-dataops`
+
+## Research
+
+Preprints on the accuracy of terrain visibility analysis (not yet peer-reviewed):
+
+- [How exact is the exact viewshed?](https://doi.org/10.5281/zenodo.24789795)
+- [Exact horizon maps on the bilinear DEM surface](https://doi.org/10.5281/zenodo.24934732)
+- [Does a more accurate viewshed matter?](https://doi.org/10.5281/zenodo.25212010)
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/nathan-leeks-911468116/)
