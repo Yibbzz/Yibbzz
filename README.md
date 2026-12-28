@@ -1,6 +1,6 @@
 # Nathan Leeks
 
-GIS developer in the UK. I build cloud data pipelines and geospatial tools in Python, and I'm interested in how accurate spatial analysis really is.
+GIS developer in the UK. I build geospatial stuff in Python, and I'm interested in how accurate spatial analysis really is.
 
 ## Projects
 
