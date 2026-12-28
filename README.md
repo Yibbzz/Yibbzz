@@ -8,6 +8,7 @@ GIS developer in the UK. I build geospatial stuff in Python, and I'm interested 
 - **[NetworkForge](https://github.com/Yibbzz/networkforge)** and its **[QGIS plugin](https://github.com/Yibbzz/networkforge-qgis)**: add proposed roads, cycleways and paths to OpenStreetMap, and compare routes before and after. `pip install networkforge`
 - **[GeoServer ConfigOps](https://github.com/Yibbzz/geoserver-configops)**: GeoServer configuration as code, with plan, apply and drift detection. `pip install geoserver-configops`
 - **[GeoServer DataOps](https://github.com/Yibbzz/geoserver-dataops)**: open GIS data loaded into PostGIS and kept up to date from YAML files. `pip install geoserver-dataops`
+- **[PhotoFootprint](https://github.com/Yibbzz/photofootprint)** (in development): a QGIS plugin that finds which of your site photos show a chosen spot, using each photo's GPS, compass and lens data. This is what I'm working on now.
 
 ## Research
 
