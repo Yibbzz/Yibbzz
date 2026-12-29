@@ -2,6 +2,8 @@
 
 GIS developer in the UK. I build geospatial tools in Python, and I'm interested in how accurate spatial analysis really is.
 
+[Website](https://yibbzz.github.io/)
+
 ## Projects
 
 - **[viewshed](https://github.com/Yibbzz/viewshed)**: fast, exact line-of-sight analysis for Python and Rust, including wind farm visibility. `pip install viewshed`
@@ -21,4 +23,4 @@ Preprints on the accuracy of terrain visibility analysis (not yet peer-reviewed)
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/nathan-leeks-911468116/)
-[Website](https://yibbzz.github.io/)
+
